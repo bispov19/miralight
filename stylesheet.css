@@ -71,9 +71,28 @@
   max-height: 420px;
 }
 
+/* The list keeps a gutter on its right for the (overlay) scrollbar, so rows
+   and the selection highlight never run underneath it. */
 .miralight-results {
-  padding: 6px 8px 8px 8px;
+  padding: 6px 2px 8px 10px;
 }
+
+.miralight-results-box {
+  padding-right: 10px;
+}
+
+.miralight-results StScrollBar {
+  min-width: 6px;
+}
+
+.miralight-results StScrollBar > .vhandle {
+  border: 1px solid transparent;
+  border-radius: 3px;
+}
+.miralight-dark .miralight-results StScrollBar > .vhandle { background-color: rgba(255, 255, 255, 0.28); }
+.miralight-dark .miralight-results StScrollBar > .vhandle:hover { background-color: rgba(255, 255, 255, 0.45); }
+.miralight-light .miralight-results StScrollBar > .vhandle { background-color: rgba(0, 0, 0, 0.25); }
+.miralight-light .miralight-results StScrollBar > .vhandle:hover { background-color: rgba(0, 0, 0, 0.4); }
 
 .miralight-section-header {
   font-size: 11px;
@@ -189,8 +208,10 @@
 
 .miralight-preview-text {
   font-size: 12.5px;
+  text-align: center;
 }
 .miralight-preview-text.monospace {
+  text-align: left;
   font-family: monospace;
   font-size: 11px;
   padding: 8px 10px;
@@ -221,6 +242,7 @@
 
 .miralight-preview-footer {
   font-size: 11px;
+  text-align: center;
 }
 .miralight-dark .miralight-preview-footer { color: rgba(255, 255, 255, 0.4); }
 .miralight-light .miralight-preview-footer { color: rgba(0, 0, 0, 0.4); }

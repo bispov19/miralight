@@ -75,19 +75,20 @@ export const PreviewPane = GObject.registerClass({
         this._art.set_child(this._icon);
         this.add_child(this._art);
 
-        this._title = new St.Label({style_class: 'miralight-preview-title', x_align: Clutter.ActorAlign.CENTER});
+        this._title = new St.Label({style_class: 'miralight-preview-title', x_expand: true});
         this._title.clutter_text.set({
             line_wrap: true, line_wrap_mode: Pango.WrapMode.WORD_CHAR, ellipsize: Pango.EllipsizeMode.NONE,
             line_alignment: Pango.Alignment.CENTER,
         });
         this.add_child(this._title);
 
-        this._text = new St.Label({style_class: 'miralight-preview-text', y_expand: false});
+        this._text = new St.Label({style_class: 'miralight-preview-text', x_expand: true, y_expand: false});
         this._text.clutter_text.set({line_wrap: true, line_wrap_mode: Pango.WrapMode.WORD_CHAR,
             ellipsize: Pango.EllipsizeMode.NONE});
         this.add_child(this._text);
 
-        this._info = new St.BoxLayout({style_class: 'miralight-preview-info', orientation: Clutter.Orientation.VERTICAL});
+        this._info = new St.BoxLayout({style_class: 'miralight-preview-info', orientation: Clutter.Orientation.VERTICAL,
+            x_align: Clutter.ActorAlign.CENTER});
         this._infoRows = [];
         for (let i = 0; i < 5; i++) {
             const row = new St.BoxLayout({style_class: 'miralight-preview-info-row'});
@@ -102,7 +103,8 @@ export const PreviewPane = GObject.registerClass({
         }
         this.add_child(this._info);
 
-        this._footer = new St.Label({style_class: 'miralight-preview-footer', x_align: Clutter.ActorAlign.CENTER});
+        this._footer = new St.Label({style_class: 'miralight-preview-footer', x_expand: true});
+        this._footer.clutter_text.ellipsize = Pango.EllipsizeMode.MIDDLE;
         this.add_child(this._footer);
 
         this._cancellable = null;
@@ -149,6 +151,7 @@ export const PreviewPane = GObject.registerClass({
             this._text.add_style_class_name('monospace');
         else
             this._text.remove_style_class_name('monospace');
+        this._text.clutter_text.line_alignment = monospace ? Pango.Alignment.LEFT : Pango.Alignment.CENTER;
     }
 
     clear() {
