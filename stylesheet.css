@@ -1,0 +1,226 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* Miralight search box. Colors are defined per theme class; the background
+   color itself is set from the preferences (opacity) in ui/panel.js. */
+
+.miralight-box {
+  width: 680px;
+  border-radius: 20px;
+  padding: 0;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.38);
+}
+
+.miralight-box.miralight-dark {
+  color: #f4f4f6;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.miralight-box.miralight-light {
+  color: #1d1d1f;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.22);
+}
+
+/* ---- search field ---------------------------------------------------- */
+
+.miralight-search-row {
+  padding: 12px 18px;
+  spacing: 12px;
+}
+
+.miralight-search-icon {
+  icon-size: 24px;
+}
+.miralight-dark .miralight-search-icon { color: rgba(255, 255, 255, 0.6); }
+.miralight-light .miralight-search-icon { color: rgba(0, 0, 0, 0.5); }
+
+.miralight-entry,
+.miralight-entry:focus,
+.miralight-entry:hover {
+  font-size: 24px;
+  font-weight: 300;
+  padding: 4px 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background-color: transparent;
+  outline: none;
+}
+.miralight-dark .miralight-entry { color: #f4f4f6; caret-color: #f4f4f6; selection-background-color: -st-accent-color; selected-color: -st-accent-fg-color; }
+.miralight-light .miralight-entry { color: #1d1d1f; caret-color: #1d1d1f; selection-background-color: -st-accent-color; selected-color: -st-accent-fg-color; }
+.miralight-dark .miralight-entry StLabel.hint-text { color: rgba(255, 255, 255, 0.38); }
+.miralight-light .miralight-entry StLabel.hint-text { color: rgba(0, 0, 0, 0.35); }
+
+.miralight-toast {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background-color: -st-accent-color;
+  color: -st-accent-fg-color;
+}
+
+.miralight-separator {
+  height: 1px;
+}
+.miralight-dark .miralight-separator { background-color: rgba(255, 255, 255, 0.1); }
+.miralight-light .miralight-separator { background-color: rgba(0, 0, 0, 0.09); }
+
+/* ---- results --------------------------------------------------------- */
+
+.miralight-body {
+  max-height: 420px;
+}
+
+.miralight-results {
+  padding: 6px 8px 8px 8px;
+}
+
+.miralight-section-header {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 8px 10px 3px 10px;
+}
+.miralight-dark .miralight-section-header { color: rgba(255, 255, 255, 0.45); }
+.miralight-light .miralight-section-header { color: rgba(0, 0, 0, 0.45); }
+
+.miralight-row {
+  padding: 5px 10px;
+  spacing: 11px;
+  border-radius: 10px;
+  min-height: 40px;
+}
+.miralight-dark .miralight-row:hover { background-color: rgba(255, 255, 255, 0.06); }
+.miralight-light .miralight-row:hover { background-color: rgba(0, 0, 0, 0.05); }
+
+.miralight-row:selected,
+.miralight-row:selected:hover {
+  background-color: -st-accent-color;
+  color: -st-accent-fg-color;
+}
+
+.miralight-row.top-hit {
+  padding: 7px 10px;
+  min-height: 48px;
+}
+
+.miralight-row-text {
+  spacing: 1px;
+}
+
+.miralight-row-title {
+  font-size: 14px;
+}
+.miralight-row.top-hit .miralight-row-title {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.miralight-row.answer .miralight-row-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.miralight-row-subtitle {
+  font-size: 11.5px;
+}
+.miralight-dark .miralight-row-subtitle { color: rgba(255, 255, 255, 0.52); }
+.miralight-light .miralight-row-subtitle { color: rgba(0, 0, 0, 0.5); }
+.miralight-row:selected .miralight-row-subtitle { color: rgba(255, 255, 255, 0.8); }
+
+.miralight-row-glyph {
+  font-size: 26px;
+  min-width: 32px;
+  text-align: center;
+}
+
+.miralight-row-hint {
+  font-size: 11px;
+  font-weight: bold;
+  color: transparent;
+}
+.miralight-box.show-hints .miralight-row-hint { color: rgba(127, 127, 127, 0.9); }
+.miralight-box.show-hints .miralight-row:selected .miralight-row-hint { color: rgba(255, 255, 255, 0.85); }
+
+.miralight-empty {
+  font-size: 15px;
+}
+.miralight-dark .miralight-empty { color: rgba(255, 255, 255, 0.45); }
+.miralight-light .miralight-empty { color: rgba(0, 0, 0, 0.45); }
+
+/* ---- preview pane ------------------------------------------------------ */
+
+.miralight-body.with-preview {
+  min-height: 330px;
+}
+
+.miralight-results.with-preview {
+  width: 290px;
+}
+
+.miralight-preview {
+  padding: 18px 20px 14px 16px;
+  spacing: 10px;
+}
+.miralight-dark .miralight-preview { border-left: 1px solid rgba(255, 255, 255, 0.08); }
+.miralight-light .miralight-preview { border-left: 1px solid rgba(0, 0, 0, 0.08); }
+
+.miralight-preview-art {
+  padding: 4px;
+  border-radius: 12px;
+  min-height: 96px;
+}
+.miralight-preview-art:hover { background-color: rgba(127, 127, 127, 0.12); }
+
+.miralight-preview-glyph {
+  font-size: 84px;
+  text-align: center;
+}
+.miralight-preview-glyph.big-text {
+  font-size: 34px;
+  font-weight: 600;
+  padding: 24px 0 8px 0;
+}
+
+.miralight-preview-title {
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.miralight-preview-text {
+  font-size: 12.5px;
+}
+.miralight-preview-text.monospace {
+  font-family: monospace;
+  font-size: 11px;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.miralight-dark .miralight-preview-text { color: rgba(255, 255, 255, 0.78); }
+.miralight-light .miralight-preview-text { color: rgba(0, 0, 0, 0.75); }
+.miralight-dark .miralight-preview-text.monospace { background-color: rgba(0, 0, 0, 0.25); }
+.miralight-light .miralight-preview-text.monospace { background-color: rgba(0, 0, 0, 0.05); }
+
+.miralight-preview-info {
+  spacing: 4px;
+  padding-top: 6px;
+}
+.miralight-preview-info-row {
+  spacing: 10px;
+}
+.miralight-preview-key {
+  font-size: 11.5px;
+  min-width: 78px;
+  text-align: right;
+}
+.miralight-dark .miralight-preview-key { color: rgba(255, 255, 255, 0.45); }
+.miralight-light .miralight-preview-key { color: rgba(0, 0, 0, 0.45); }
+.miralight-preview-value {
+  font-size: 11.5px;
+}
+
+.miralight-preview-footer {
+  font-size: 11px;
+}
+.miralight-dark .miralight-preview-footer { color: rgba(255, 255, 255, 0.4); }
+.miralight-light .miralight-preview-footer { color: rgba(0, 0, 0, 0.4); }

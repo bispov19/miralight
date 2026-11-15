@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="miralight">
+  <enum id="org.gnome.shell.extensions.miralight.theme">
+    <value nick="system" value="0"/>
+    <value nick="light" value="1"/>
+    <value nick="dark" value="2"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.miralight" path="/org/gnome/shell/extensions/miralight/">
+    <!-- Shortcut -->
+    <key name="toggle-shortcut" type="as">
+      <default><![CDATA[['<Control>space']]]></default>
+      <summary>Shortcut that opens and closes the search box</summary>
+    </key>
+
+    <!-- Providers / categories -->
+    <key name="disabled-providers" type="as">
+      <default>[]</default>
+      <summary>Result providers that are turned off</summary>
+      <description>Provider ids: apps, files, calculator, converter, web, settings, contacts, calendar, windows, system, clipboard, emoji, dictionary.</description>
+    </key>
+    <key name="max-results-per-category" type="i">
+      <range min="1" max="20"/>
+      <default>5</default>
+      <summary>Maximum number of results shown in each category</summary>
+    </key>
+
+    <!-- Files -->
+    <key name="search-file-contents" type="b">
+      <default>true</default>
+      <summary>Also search inside documents (full-text index)</summary>
+    </key>
+    <key name="include-folders" type="as">
+      <default>[]</default>
+      <summary>Only show files inside these folders (empty means every indexed folder)</summary>
+    </key>
+    <key name="exclude-folders" type="as">
+      <default>[]</default>
+      <summary>Never show files inside these folders</summary>
+    </key>
+
+    <!-- Web -->
+    <key name="web-engines" type="a(sss)">
+      <default><![CDATA[[('ddg', 'DuckDuckGo', 'https://duckduckgo.com/?q=%s'), ('g', 'Google', 'https://www.google.com/search?q=%s'), ('yt', 'YouTube', 'https://www.youtube.com/results?search_query=%s'), ('w', 'Wikipedia', 'https://pt.wikipedia.org/w/index.php?search=%s'), ('gh', 'GitHub', 'https://github.com/search?q=%s')]]]></default>
+      <summary>Web search engines as (prefix, name, URL template with %s)</summary>
+    </key>
+    <key name="default-web-engine" type="s">
+      <default>'ddg'</default>
+      <summary>Prefix of the engine used by the “Search the web” item</summary>
+    </key>
+
+    <!-- Currency -->
+    <key name="currency-online-rates" type="b">
+      <default>true</default>
+      <summary>Download currency exchange rates in the background</summary>
+    </key>
+
+    <!-- Clipboard -->
+    <key name="clipboard-history" type="b">
+      <default>false</default>
+      <summary>Remember clipboard history (kept only in memory)</summary>
+    </key>
+    <key name="clipboard-history-size" type="i">
+      <range min="5" max="200"/>
+      <default>50</default>
+      <summary>Number of clipboard entries to remember</summary>
+    </key>
+
+    <!-- Appearance -->
+    <key name="theme" enum="org.gnome.shell.extensions.miralight.theme">
+      <default>'system'</default>
+      <summary>Color theme of the search box</summary>
+    </key>
+    <key name="background-opacity" type="d">
+      <range min="0.3" max="1.0"/>
+      <default>0.78</default>
+      <summary>Opacity of the search box background</summary>
+    </key>
+    <key name="blur" type="b">
+      <default>true</default>
+      <summary>Blur what is behind the search box</summary>
+    </key>
+    <key name="blur-radius" type="i">
+      <range min="4" max="80"/>
+      <default>36</default>
+      <summary>Blur strength</summary>
+    </key>
+    <key name="show-preview" type="b">
+      <default>true</default>
+      <summary>Show the preview panel next to the results</summary>
+    </key>
+    <key name="usage-reset" type="u">
+      <default>0</default>
+      <summary>Incremented by the preferences to clear learned usage</summary>
+    </key>
+    <key name="remember-last-query" type="b">
+      <default>true</default>
+      <summary>Show the previous search (selected) when reopening</summary>
+    </key>
+  </schema>
+</schemalist>

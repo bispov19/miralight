@@ -1,0 +1,492 @@
+# Brazilian Portuguese translation for Miralight.
+# SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: miralight\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: prefs.js:13 ui/strings.js:17
+msgid "Applications"
+msgstr "Aplicativos"
+
+#: prefs.js:13
+msgid "Installed apps, including Flatpak"
+msgstr "Aplicativos instalados, incluindo Flatpak"
+
+#: prefs.js:14
+msgid "Files and Folders"
+msgstr "Arquivos e pastas"
+
+#: prefs.js:14
+msgid "From the system file index (LocalSearch)"
+msgstr "Do índice de arquivos do sistema (LocalSearch)"
+
+#: prefs.js:15 ui/strings.js:15
+msgid "Calculator"
+msgstr "Calculadora"
+
+#: prefs.js:15
+msgid "Type math like 2+2*3 or 15% of 200"
+msgstr "Digite contas como 2+2*3 ou 15% de 200"
+
+#: prefs.js:16
+msgid "Unit and Currency Conversion"
+msgstr "Conversão de unidades e moedas"
+
+#: prefs.js:16
+msgid "10 km in miles, 100 usd in brl"
+msgstr "10 km em milhas, 100 usd em brl"
+
+#: prefs.js:17
+msgid "System Settings"
+msgstr "Configurações do sistema"
+
+#: prefs.js:17
+msgid "Panels of the Settings app"
+msgstr "Painéis do aplicativo Configurações"
+
+#: prefs.js:18 ui/strings.js:19
+msgid "Open Windows"
+msgstr "Janelas abertas"
+
+#: prefs.js:18
+msgid "Switch to a window that is already open"
+msgstr "Alternar para uma janela já aberta"
+
+#: prefs.js:19 ui/strings.js:20
+msgid "System Actions"
+msgstr "Ações do sistema"
+
+#: prefs.js:19
+msgid "Lock, suspend, restart, power off, log out"
+msgstr "Bloquear, suspender, reiniciar, desligar, sair"
+
+#: prefs.js:20 ui/strings.js:28
+msgid "Contacts"
+msgstr "Contatos"
+
+#: prefs.js:20
+msgid "From GNOME Contacts / Evolution Data Server"
+msgstr "Do GNOME Contatos / Evolution Data Server"
+
+#: prefs.js:21
+msgid "Calendar Events"
+msgstr "Eventos da agenda"
+
+#: prefs.js:21
+msgid "From GNOME Calendar / Evolution Data Server"
+msgstr "Da GNOME Agenda / Evolution Data Server"
+
+#: prefs.js:22 ui/strings.js:31
+msgid "Emoji"
+msgstr "Emoji"
+
+#: prefs.js:22
+msgid "Find emoji by name and copy them"
+msgstr "Encontrar emojis pelo nome e copiá-los"
+
+#: prefs.js:23
+msgid "Dictionary"
+msgstr "Dicionário"
+
+#: prefs.js:23
+msgid "English definitions from WordNet, if installed (dnf install wordnet)"
+msgstr "Definições em inglês do WordNet, se instalado (dnf install wordnet)"
+
+#: prefs.js:24
+msgid "Web Search"
+msgstr "Pesquisa na web"
+
+#: prefs.js:24
+msgid "“Search the web” item and search prefixes"
+msgstr "Item “Pesquisar na web” e prefixos de busca"
+
+#: prefs.js:40
+msgid "General"
+msgstr "Geral"
+
+#: prefs.js:43
+msgid "Keyboard Shortcut"
+msgstr "Atalho de teclado"
+
+#: prefs.js:44
+msgid "Ctrl+Space is also used by some input methods (IBus, Fcitx) to switch languages. If the search box does not open, or typing in other languages stops working, choose another shortcut, for example Alt+Space or Ctrl+Alt+Space."
+msgstr "Ctrl+Espaço também é usado por alguns métodos de entrada (IBus, Fcitx) para trocar de idioma. Se a busca não abrir, ou se digitar em outros idiomas parar de funcionar, escolha outro atalho, por exemplo Alt+Espaço ou Ctrl+Alt+Espaço."
+
+#: prefs.js:49
+msgid "Disabled"
+msgstr "Desativado"
+
+#: prefs.js:59
+msgid "Open Miralight"
+msgstr "Abrir a Miralight"
+
+#: prefs.js:66
+msgid "Quick choices"
+msgstr "Escolhas rápidas"
+
+#: prefs.js:78
+msgid "Appearance"
+msgstr "Aparência"
+
+#: prefs.js:80
+msgid "Theme"
+msgstr "Tema"
+
+#: prefs.js:81
+msgid "Follow system"
+msgstr "Seguir o sistema"
+
+#: prefs.js:81
+msgid "Light"
+msgstr "Claro"
+
+#: prefs.js:81
+msgid "Dark"
+msgstr "Escuro"
+
+#: prefs.js:88
+msgid "Background opacity"
+msgstr "Opacidade do fundo"
+
+#: prefs.js:89
+msgid "Blur the background"
+msgstr "Desfocar o fundo"
+
+#: prefs.js:90
+msgid "Blurs what is behind the search box"
+msgstr "Desfoca o que está atrás da caixa de busca"
+
+#: prefs.js:91
+msgid "Blur strength"
+msgstr "Intensidade do desfoque"
+
+#: prefs.js:94
+msgid "Preview panel"
+msgstr "Painel de pré-visualização"
+
+#: prefs.js:95
+msgid "Show a preview of the selected item on the right"
+msgstr "Mostrar uma prévia do item selecionado à direita"
+
+#: prefs.js:96
+msgid "Remember last search"
+msgstr "Lembrar a última busca"
+
+#: prefs.js:97
+msgid "Reopen with the previous search selected, ready to be replaced"
+msgstr "Reabrir com a busca anterior selecionada, pronta para ser substituída"
+
+#: prefs.js:104
+msgid "Set Shortcut"
+msgstr "Definir atalho"
+
+#: prefs.js:105
+msgid "Press the new key combination, Esc to cancel or Backspace to disable."
+msgstr "Pressione a nova combinação de teclas, Esc para cancelar ou Backspace para desativar."
+
+#: prefs.js:107
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: prefs.js:134
+msgid "Search"
+msgstr "Busca"
+
+#: prefs.js:137
+msgid "Categories"
+msgstr "Categorias"
+
+#: prefs.js:138
+msgid "Choose which kinds of results appear."
+msgstr "Escolha quais tipos de resultado aparecem."
+
+#: prefs.js:161
+msgid "Results"
+msgstr "Resultados"
+
+#: prefs.js:163
+msgid "Results per category"
+msgstr "Resultados por categoria"
+
+#: prefs.js:171
+msgid "Files"
+msgstr "Arquivos"
+
+#: prefs.js:172
+msgid "Files come from the system index. Folders indexed by the system are set in Settings → Search."
+msgstr "Os arquivos vêm do índice do sistema. As pastas indexadas são definidas em Configurações → Pesquisa."
+
+#: prefs.js:174
+msgid "Search inside documents"
+msgstr "Buscar dentro dos documentos"
+
+#: prefs.js:175
+msgid "Match words in the contents of indexed documents"
+msgstr "Encontrar palavras no conteúdo dos documentos indexados"
+
+#: prefs.js:176
+msgid "Only search in"
+msgstr "Buscar somente em"
+
+#: prefs.js:177
+msgid "Empty means every indexed folder"
+msgstr "Vazio significa todas as pastas indexadas"
+
+#: prefs.js:178
+msgid "Never show files from"
+msgstr "Nunca mostrar arquivos de"
+
+#: prefs.js:182
+msgid "Search Filters"
+msgstr "Filtros de busca"
+
+#: prefs.js:183
+msgid "kind:folder  kind:image  kind:pdf  kind:document  kind:music  kind:video  in:~/Documents\nPortuguese words also work: kind:pasta, kind:imagem, em:~/Documentos"
+msgstr "kind:pasta  kind:imagem  kind:pdf  kind:documento  kind:musica  kind:video  em:~/Documentos\nPalavras em inglês também funcionam: kind:folder, kind:image, in:~/Documents"
+
+#: prefs.js:202 prefs.js:277
+msgid "Remove"
+msgstr "Remover"
+
+#: prefs.js:216
+msgid "Add folder"
+msgstr "Adicionar pasta"
+
+#: prefs.js:246 ui/strings.js:33
+msgid "Web"
+msgstr "Web"
+
+#: prefs.js:248
+msgid "Search Engines"
+msgstr "Mecanismos de busca"
+
+#: prefs.js:249
+#, javascript-format
+msgid "Type a prefix and a space to search directly, e.g. “g gnome shell”. Use %s where the search text goes. Nothing is sent until you choose a web result."
+msgstr "Digite um prefixo e um espaço para buscar direto, ex.: “g gnome shell”. Use %s onde o texto da busca entra. Nada é enviado até você escolher um resultado da web."
+
+#: prefs.js:255
+msgid "Default engine"
+msgstr "Mecanismo padrão"
+
+#: prefs.js:272
+msgid "Prefix"
+msgstr "Prefixo"
+
+#: prefs.js:273
+msgid "Name"
+msgstr "Nome"
+
+#: prefs.js:274
+msgid "URL"
+msgstr "URL"
+
+#: prefs.js:301
+msgid "Add Engine"
+msgstr "Adicionar mecanismo"
+
+#: prefs.js:305
+msgid "New engine"
+msgstr "Novo mecanismo"
+
+#: prefs.js:320
+msgid "Privacy"
+msgstr "Privacidade"
+
+#: prefs.js:322
+msgid "Network"
+msgstr "Rede"
+
+#: prefs.js:323
+msgid "What you type never leaves this computer, except when you open a web search result or when currency rates are downloaded (only the list of rates is requested, never your text)."
+msgstr "O que você digita nunca sai deste computador, exceto quando você abre um resultado de pesquisa na web ou quando as cotações de moedas são baixadas (só a lista de cotações é pedida, nunca o seu texto)."
+
+#: prefs.js:326
+msgid "Download currency rates"
+msgstr "Baixar cotações de moedas"
+
+#: prefs.js:327
+msgid "Updated in the background at most a few times per day"
+msgstr "Atualizadas em segundo plano, no máximo algumas vezes por dia"
+
+#: prefs.js:331
+msgid "Clipboard History"
+msgstr "Histórico da área de transferência"
+
+#: prefs.js:332
+msgid "When on, text you copy is kept in memory (never written to disk) so you can search it with the “clip ” prefix. Passwords copied from password managers may end up in the history."
+msgstr "Quando ativado, o texto que você copia fica na memória (nunca é gravado em disco) para você buscá-lo com o prefixo “clip ”. Senhas copiadas de gerenciadores de senhas podem acabar no histórico."
+
+#: prefs.js:335
+msgid "Remember clipboard history"
+msgstr "Lembrar o histórico da área de transferência"
+
+#: prefs.js:337
+msgid "Entries to keep"
+msgstr "Itens a manter"
+
+#: prefs.js:346
+msgid "Learning"
+msgstr "Aprendizado"
+
+#: prefs.js:347
+msgid "Miralight remembers which results you open to rank them higher. This data stays in ~/.local/share/miralight/usage.json."
+msgstr "A Miralight lembra quais resultados você abre para mostrá-los mais acima. Esses dados ficam em ~/.local/share/miralight/usage.json."
+
+#: prefs.js:350
+msgid "Forget Usage History"
+msgstr "Esquecer o histórico de uso"
+
+#: providers/clipboard.js:125
+msgid "just now"
+msgstr "agora mesmo"
+
+#: providers/clipboard.js:126
+#, javascript-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "há %d minuto"
+msgstr[1] "há %d minutos"
+
+#: providers/clipboard.js:127
+#, javascript-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "há %d hora"
+msgstr[1] "há %d horas"
+
+#: providers/clipboard.js:132
+#, javascript-format
+msgid "%d character"
+msgid_plural "%d characters"
+msgstr[0] "%d caractere"
+msgstr[1] "%d caracteres"
+
+#: providers/clipboard.js:153 ui/strings.js:32
+msgid "Clipboard"
+msgstr "Área de transferência"
+
+#: providers/converter.js:115
+msgid "Updating exchange rates…"
+msgstr "Atualizando cotações…"
+
+#: providers/converter.js:116
+msgid "Exchange rates are turned off in the preferences"
+msgstr "As cotações estão desativadas nas preferências"
+
+#: providers/converter.js:144
+#, javascript-format
+msgid "ECB rates of %s"
+msgstr "cotação do BCE de %s"
+
+#: providers/dictionary.js:196
+msgid "WordNet (English)"
+msgstr "WordNet (inglês)"
+
+#: providers/web.js:73
+#, javascript-format
+msgid "Open %s"
+msgstr "Abrir %s"
+
+#: providers/web.js:92
+#, javascript-format
+msgid "Search %s for “%s”"
+msgstr "Pesquisar no %s por “%s”"
+
+#: providers/windows.js:41
+#, javascript-format
+msgid "Workspace %d"
+msgstr "Espaço de trabalho %d"
+
+#: ui/panel.js:93
+msgid "Miralight Search"
+msgstr "Pesquisa Miralight"
+
+#: ui/panel.js:123
+msgid "No Results"
+msgstr "Nenhum resultado"
+
+#: ui/panel.js:437
+msgid "File copied"
+msgstr "Arquivo copiado"
+
+#: ui/panel.js:457 ui/panel.js:467
+msgid "Copied"
+msgstr "Copiado"
+
+#: ui/preview.js:204 ui/preview.js:215 ui/preview.js:234
+msgid "Where"
+msgstr "Onde"
+
+#: ui/preview.js:215
+msgid "Status"
+msgstr "Situação"
+
+#: ui/preview.js:215
+msgid "File not found"
+msgstr "Arquivo não encontrado"
+
+#: ui/preview.js:228
+msgid "Kind"
+msgstr "Tipo"
+
+#: ui/preview.js:230
+msgid "Size"
+msgstr "Tamanho"
+
+#: ui/preview.js:233
+msgid "Modified"
+msgstr "Modificado"
+
+#: ui/strings.js:14
+msgid "Top Hit"
+msgstr "Melhor resultado"
+
+#: ui/strings.js:16
+msgid "Conversion"
+msgstr "Conversão"
+
+#: ui/strings.js:18
+msgid "Settings"
+msgstr "Configurações"
+
+#: ui/strings.js:21
+msgid "Documents"
+msgstr "Documentos"
+
+#: ui/strings.js:22
+msgid "Folders"
+msgstr "Pastas"
+
+#: ui/strings.js:23
+msgid "Images"
+msgstr "Imagens"
+
+#: ui/strings.js:24
+msgid "PDF Documents"
+msgstr "Documentos PDF"
+
+#: ui/strings.js:25
+msgid "Music"
+msgstr "Música"
+
+#: ui/strings.js:26
+msgid "Movies"
+msgstr "Vídeos"
+
+#: ui/strings.js:27
+msgid "Other Files"
+msgstr "Outros arquivos"
+
+#: ui/strings.js:29
+msgid "Events"
+msgstr "Eventos"
+
+#: ui/strings.js:30
+msgid "Definition"
+msgstr "Definição"

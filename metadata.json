@@ -1,0 +1,12 @@
+{
+  "uuid": "miralight@viniciusbispo19",
+  "name": "Miralight",
+  "description": "A universal search box for GNOME. Press Ctrl+Space to find and open apps, files, folders, settings and more, with instant results, a calculator, unit conversion and quick previews.",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.miralight",
+  "gettext-domain": "miralight",
+  "url": "https://github.com/viniciusbispo19/miralight",
+  "version-name": "0.1.0"
+}
