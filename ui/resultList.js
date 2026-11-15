@@ -111,7 +111,8 @@ export const ResultList = GObject.registerClass({
             style_class: 'miralight-results',
             hscrollbar_policy: St.PolicyType.NEVER,
             vscrollbar_policy: St.PolicyType.AUTOMATIC,
-            overlay_scrollbars: true,
+            // The scrollbar gets its own column next to the rows (never on top of them).
+            overlay_scrollbars: false,
             x_expand: true,
             y_expand: true,
         });

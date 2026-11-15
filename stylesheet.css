@@ -71,10 +71,10 @@
   max-height: 420px;
 }
 
-/* The list keeps a gutter on its right for the (overlay) scrollbar, so rows
-   and the selection highlight never run underneath it. */
+/* The scrollbar has its own column: 10px from the rows (and the selection
+   highlight), 6px from the preview divider. */
 .miralight-results {
-  padding: 6px 2px 8px 10px;
+  padding: 6px 6px 8px 10px;
 }
 
 .miralight-results-box {
@@ -83,6 +83,7 @@
 
 .miralight-results StScrollBar {
   min-width: 6px;
+  width: 6px;
 }
 
 .miralight-results StScrollBar > .vhandle {
