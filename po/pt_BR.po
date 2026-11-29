@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: miralight\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 15:51-0300\n"
+"POT-Creation-Date: 2026-11-29 11:38-0300\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -40,12 +40,12 @@ msgid "Features"
 msgstr "Recursos"
 
 #: prefs/aboutPage.js:100
-msgid "License"
-msgstr "Licença"
+msgid "Notice"
+msgstr "Aviso"
 
 #: prefs/aboutPage.js:101
-msgid "MIT with mandatory attribution"
-msgstr "MIT com atribuição obrigatória"
+msgid "Miralight is an independent, open source project."
+msgstr "Miralight é um projeto independente e de código aberto."
 
 #: prefs.js:19 ui/strings.js:21
 msgid "Applications"

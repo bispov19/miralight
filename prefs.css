@@ -7,7 +7,7 @@
 .about-hero {
     padding: 32px 24px 28px;
     border-radius: 16px;
-    border: 1px solid #a78bfa;
+    border: 1px solid #2dd4bf;
     background-color: var(--card-bg-color);
-    box-shadow: 0 0 0 3px alpha(#a78bfa, 0.12);
+    box-shadow: 0 0 0 3px alpha(#2dd4bf, 0.12);
 }

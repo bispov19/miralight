@@ -5,8 +5,15 @@
   Licensed under the MIT License with Attribution Requirement - see LICENSE file
   SPDX-License-Identifier: LicenseRef-MIT-Attribution
 -->
-  <defs><linearGradient id="lens" gradientUnits="userSpaceOnUse" x1="54" y1="54" x2="200" y2="200"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
-  <g transform="translate(-22 -22) scale(1.17)"><circle cx="112" cy="112" r="58" fill="none" stroke="url(#lens)" stroke-width="16"/>
-  <path d="M155 155 L196 196" stroke="url(#lens)" stroke-width="19" stroke-linecap="round"/>
-  <path d="M112 82 C114 104 120 110 142 112 C120 114 114 120 112 142 C110 120 104 114 82 112 C104 110 110 104 112 82 Z" fill="#ffb347"/></g>
+  <defs>
+    <linearGradient id="lens" gradientUnits="userSpaceOnUse" x1="56" y1="76" x2="206" y2="226">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="118" cy="138" r="62" fill="none" stroke="url(#lens)" stroke-width="16"/>
+  <path d="M163.5 183.5 L204 224" fill="none" stroke="url(#lens)" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="95" cy="138" r="10" fill="url(#lens)"/>
+  <circle cx="141" cy="138" r="10" fill="url(#lens)"/>
+  <circle cx="118" cy="34" r="17" fill="#ffb347"/>
 </svg>

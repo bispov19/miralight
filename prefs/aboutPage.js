@@ -97,8 +97,8 @@ export function buildAboutPage({window, info}) {
     }));
     credits.add(infoRow({
         icon: 'dialog-information-symbolic',
-        title: _('License'),
-        subtitle: `${_('MIT with mandatory attribution')} (LicenseRef-MIT-Attribution)`,
+        title: _('Notice'),
+        subtitle: _('Miralight is an independent, open source project.'),
         wrap: true,
     }));
     page.add(credits);
