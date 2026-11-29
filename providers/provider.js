@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // The common contract every result provider follows. To add a new kind of
 // result, subclass Provider in providers/<name>.js and list it in
 // extension.js. Nothing else needs to change.

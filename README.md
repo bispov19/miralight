@@ -1,11 +1,46 @@
+<p align="center"><img src="icons/miralight-mark.svg" width="128" alt="Miralight icon"></p>
+
 # Miralight
 
-A universal search box for GNOME Shell. Press **Ctrl+Space**, type, press **Enter**.
+**A universal search box for GNOME Shell: apps, files, settings, calculator, conversions, emoji and more, one shortcut away.**
 
-Miralight finds applications, files and folders (by name and by content), settings
-panels, open windows, contacts, calendar events, emoji and more. It shows the best
-match first, groups results by category, previews the selected item on the right,
-and answers math, unit and currency conversions right in the box.
+| Search | Calculator |
+| --- | --- |
+| ![Search](store/screenshots/01-search.png) | ![Calculator](store/screenshots/02-calculator.png) |
+
+| Unit conversion | Emoji |
+| --- | --- |
+| ![Unit conversion](store/screenshots/03-conversion.png) | ![Emoji](store/screenshots/04-emoji.png) |
+
+## Description
+
+Miralight is a native GNOME Shell extension. Press Ctrl+Space, type, press Enter. It finds applications, files and folders by name and content, settings panels, open windows, system actions, contacts, calendar events, emoji and definitions, shows the best match first and groups the rest by category.
+
+Math, unit conversions and currency conversions are answered right in the box, and Enter copies the result. A preview pane on the right shows thumbnails, text and details of the selected item.
+
+Ranking learns from what you open, tolerates typos and understands initials. Filters such as `kind:pdf` and `in:~/Documents` narrow the search, in English and in Portuguese.
+
+Nothing you type leaves the computer unless you open a web result. Usage history stays local and can be erased, currency downloads can be turned off, and clipboard history is off by default and kept in memory only.
+
+---
+
+## Em português
+
+Uma busca universal para o GNOME Shell. Aperte **Ctrl+Espaço**, digite e aperte **Enter**: apps, arquivos e pastas, configurações, janelas abertas, ações do sistema, contatos, eventos, emoji e definições, com o melhor resultado em primeiro e uma prévia ao lado. Também calcula e converte unidades e moedas na própria caixa. O que você digita não sai do computador, a menos que você abra um resultado da web.
+
+| Busca | Calculadora |
+| --- | --- |
+| ![Busca](docs/screenshots/search.png) | ![Calculadora](docs/screenshots/calculator.png) |
+
+| Conversão | Emoji |
+| --- | --- |
+| ![Conversão](docs/screenshots/conversion.png) | ![Emoji](docs/screenshots/emoji.png) |
+
+| Preferências | Sobre |
+| --- | --- |
+| ![Preferências](docs/screenshots/preferences.png) | ![Sobre](docs/screenshots/about.png) |
+
+---
 
 ## What it searches
 
@@ -36,7 +71,7 @@ skipped quietly.
 ## Install from source
 
 ```sh
-git clone <this repository> ~/Projetos/miralight
+git clone https://github.com/bispov19/miralight.git ~/Projetos/miralight
 cd ~/Projetos/miralight
 ./build.sh install      # builds and installs the zip with gnome-extensions
 ```
@@ -117,7 +152,9 @@ ui/roundedBlur.js    background blur clipped to rounded corners
 search/engine.js     runs providers, cancels stale queries, ranks and groups results
 search/query.js      filter parsing (kind:, in:)
 ui/preview.js        preview pane (thumbnails, text, file info, Sushi)
+prefs/aboutPage.js   About page of the preferences
 providers/*.js       one file per kind of result, all following providers/provider.js
+store/               publication sheet: icon, screenshots and texts
 lib/                 fuzzy matching, usage learning, text and file helpers
 ```
 
@@ -126,6 +163,46 @@ to the list in `extension.js`.
 
 Logs: `journalctl -f -o cat /usr/bin/gnome-shell | grep -i miralight`
 
-## License
+## Créditos / Credits
 
-GPL-2.0-or-later. See `LICENSE`.
+**Miralight** foi criada e é mantida por **Vinícius de Souza Bispo** — [github.com/bispov19](https://github.com/bispov19).
+Repositório original: [github.com/bispov19/miralight](https://github.com/bispov19/miralight).
+
+**Atribuição obrigatória:** é uma condição da [licença](LICENSE), não um pedido. Quem distribuir ou disponibilizar uma cópia, um fork, uma versão modificada ou outro projeto com partes substanciais da Miralight deve:
+
+1. manter o aviso `Copyright (c) 2026 Vinícius de Souza Bispo`, os cabeçalhos dos arquivos e o texto da licença;
+2. mostrar no README (e na tela "Sobre", se houver) exatamente este crédito, com o link:
+
+   ```
+   Based on Miralight by Vinícius de Souza Bispo
+   https://github.com/bispov19/miralight
+   ```
+
+3. avisar que modificou o código, se for o caso, e não se apresentar como a Miralight original.
+
+Sem cumprir essas condições, não há permissão de uso do código. Quem só usa a extensão no próprio computador não precisa fazer nada.
+
+**Miralight** was created and is maintained by **Vinícius de Souza Bispo** — [github.com/bispov19](https://github.com/bispov19).
+Original repository: [github.com/bispov19/miralight](https://github.com/bispov19/miralight).
+
+**Attribution required:** this is a condition of the [license](LICENSE), not a request. Anyone distributing or making available a copy, a fork, a modified version or another project containing substantial portions of Miralight must:
+
+1. keep the `Copyright (c) 2026 Vinícius de Souza Bispo` notice, the file headers and the license text;
+2. show in the README (and on the "About" screen, if any) exactly this credit, with the link:
+
+   ```
+   Based on Miralight by Vinícius de Souza Bispo
+   https://github.com/bispov19/miralight
+   ```
+
+3. state that the code was modified, if so, and not be presented as the original Miralight.
+
+Without meeting these conditions, there is no permission to use the code. If you only use the extension on your own computer, you do not need to do anything.
+
+## Licença / License
+
+[MIT com atribuição obrigatória / MIT License with Attribution Requirement](LICENSE) (`LicenseRef-MIT-Attribution`) — Copyright (c) 2026 Vinícius de Souza Bispo
+
+> **Nota:** não é a licença MIT pura. Ela tem condições adicionais, por isso o GitHub pode mostrá-la como "Other".
+>
+> **Note:** this is not the pure MIT License. It has additional conditions, so GitHub may show it as "Other".

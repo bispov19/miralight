@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Parses the text typed into a Query: strips filters such as
 //   kind:pasta  kind:imagem  kind:pdf  em:~/Documentos  in:"~/My Folder"
 // and prepares the remaining text for matching.

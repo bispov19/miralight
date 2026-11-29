@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Calculator: "2+2*3", "15% de 200", "sqrt(16)", "2^10", "5!".
 // Enter copies the result.
 

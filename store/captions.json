@@ -1,0 +1,7 @@
+[
+  {"file": "screenshots/01-search.png", "caption": "Apps and settings as you type, with the best match first"},
+  {"file": "screenshots/02-calculator.png", "caption": "Calculator in the search box"},
+  {"file": "screenshots/03-conversion.png", "caption": "Unit conversion"},
+  {"file": "screenshots/04-emoji.png", "caption": "Emoji search by name"},
+  {"file": "screenshots/05-preferences.png", "caption": "Preferences"}
+]

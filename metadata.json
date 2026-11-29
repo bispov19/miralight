@@ -7,6 +7,9 @@
   ],
   "settings-schema": "org.gnome.shell.extensions.miralight",
   "gettext-domain": "miralight",
+  "author": "Vinícius de Souza Bispo",
+  "author-url": "https://github.com/bispov19",
   "url": "https://github.com/bispov19/miralight",
+  "license": "LicenseRef-MIT-Attribution",
   "version-name": "0.1.0"
 }

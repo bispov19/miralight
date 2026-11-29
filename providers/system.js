@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // System actions: lock, suspend, restart, power off, log out, switch user...
 // Uses the Shell's own action list (the same one the Overview search uses),
 // so names and keywords are already translated. Power off, restart and log

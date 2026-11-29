@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Miralight preferences (Libadwaita).
 
 import Adw from 'gi://Adw';
@@ -8,6 +12,8 @@ import GLib from 'gi://GLib';
 import Gtk from 'gi://Gtk';
 
 import {ExtensionPreferences, gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
+
+import {buildAboutPage} from './prefs/aboutPage.js';
 
 const PROVIDERS = [
     ['apps', () => _('Applications'), () => _('Installed apps, including Flatpak')],
@@ -24,6 +30,29 @@ const PROVIDERS = [
     ['web', () => _('Web Search'), () => _('“Search the web” item and search prefixes')],
 ];
 
+/** Data shown in the About page; prefs/aboutPage.js only draws it. */
+function aboutInfo(metadata, extensionPath) {
+    return {
+        name: 'Miralight',
+        description: _('A universal search box for GNOME Shell.'),
+        version: metadata['version-name'] ?? String(metadata.version ?? '?'),
+        license: 'MIT + Attribution',
+        repoUrl: metadata.url ?? 'https://github.com/bispov19/miralight',
+        logoPath: GLib.build_filenamev([extensionPath, 'icons', 'miralight-mark.svg']),
+        author: {name: 'ViniB19', role: _('Web Developer · Author and maintainer')},
+        features: [
+            _('Apps, files and settings'),
+            _('Calculator'),
+            _('Unit and currency conversion'),
+            _('Emoji'),
+            _('Clipboard history'),
+            _('Preview panel'),
+            _('Results that learn from use'),
+            _('Nothing you type leaves the computer'),
+        ],
+    };
+}
+
 export default class MiralightPreferences extends ExtensionPreferences {
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
@@ -32,6 +61,21 @@ export default class MiralightPreferences extends ExtensionPreferences {
         window.add(this._searchPage(window, settings));
         window.add(this._webPage(settings));
         window.add(this._privacyPage(settings));
+
+        // Icons of the About page, and its card style (prefs.css).
+        const display = Gdk.Display.get_default();
+        const iconTheme = Gtk.IconTheme.get_for_display(display);
+        const iconsDir = GLib.build_filenamev([this.path, 'icons']);
+        if (!iconTheme.get_search_path().includes(iconsDir))
+            iconTheme.add_search_path(iconsDir);
+        const css = new Gtk.CssProvider();
+        css.load_from_path(GLib.build_filenamev([this.path, 'prefs.css']));
+        Gtk.StyleContext.add_provider_for_display(display, css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION);
+        window.connect('close-request', () => {
+            Gtk.StyleContext.remove_provider_for_display(display, css);
+            return false;
+        });
+        window.add(buildAboutPage({window, info: aboutInfo(this.metadata, this.path)}));
     }
 
     // ---- General ---------------------------------------------------------

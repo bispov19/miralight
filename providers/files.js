@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Files and folders from the system indexer (LocalSearch / Tracker 3),
 // queried with SPARQL over D-Bus. Searches file names and, optionally,
 // document contents (full-text index). No external commands are run.

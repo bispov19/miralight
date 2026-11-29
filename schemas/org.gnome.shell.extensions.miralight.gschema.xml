@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Miralight
+  Copyright (c) 2026 Vinícius de Souza Bispo
+  Licensed under the MIT License with Attribution Requirement - see LICENSE file
+  SPDX-License-Identifier: LicenseRef-MIT-Attribution
+-->
 <schemalist gettext-domain="miralight">
   <enum id="org.gnome.shell.extensions.miralight.theme">
     <value nick="system" value="0"/>

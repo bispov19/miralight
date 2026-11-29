@@ -1,0 +1,13 @@
+/* Miralight
+   Copyright (c) 2026 Vinícius de Souza Bispo
+   Licensed under the MIT License with Attribution Requirement - see LICENSE file
+   SPDX-License-Identifier: LicenseRef-MIT-Attribution */
+/* Preferences window (GTK 4 + libadwaita). stylesheet.css is only for the Shell. */
+
+.about-hero {
+    padding: 32px 24px 28px;
+    border-radius: 16px;
+    border: 1px solid #a78bfa;
+    background-color: var(--card-bg-color);
+    box-shadow: 0 0 0 3px alpha(#a78bfa, 0.12);
+}

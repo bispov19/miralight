@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Scrollable list of results grouped in sections. Rows and headers are
 // pooled: they are created on demand once and then only re-filled,
 // re-ordered and shown/hidden on each update.

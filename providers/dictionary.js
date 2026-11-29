@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Word definitions from a local WordNet database (English), if installed
 // (Fedora: `sudo dnf install wordnet`). Lookups are binary searches in the
 // sorted index files with small asynchronous reads: nothing is loaded into

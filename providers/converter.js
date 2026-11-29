@@ -1,4 +1,8 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// Miralight
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
+//
 // Unit and currency conversion:
 //   "10 km em milhas", "5 ft em cm", "32 f to c", "1 gib em mb"
 //   "100 usd em brl", "R$ 50 em euros", "100 dólares"

@@ -1,5 +1,9 @@
 #!/bin/bash
-# SPDX-License-Identifier: GPL-2.0-or-later
+# Miralight
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License with Attribution Requirement - see LICENSE file
+# SPDX-License-Identifier: LicenseRef-MIT-Attribution
+#
 # Usage: ./build.sh [all|pot|pack|install|nested]
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -22,6 +26,7 @@ pack)
     mkdir -p build
     gnome-extensions pack --force --out-dir=build \
         --extra-source=lib --extra-source=search --extra-source=providers --extra-source=ui \
+        --extra-source=prefs --extra-source=prefs.css --extra-source=icons \
         --extra-source=LICENSE --podir=po \
         --schema=schemas/org.gnome.shell.extensions.miralight.gschema.xml .
     echo "build/$UUID.shell-extension.zip"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 15:39-0300\n"
+"POT-Creation-Date: 2026-11-15 15:51-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,111 +18,176 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: prefs.js:13 ui/strings.js:17
+#: prefs/aboutPage.js:59
+#, javascript-format
+msgid "Version %s"
+msgstr ""
+
+#: prefs/aboutPage.js:72
+msgid "About"
+msgstr ""
+
+#: prefs/aboutPage.js:78
+msgid "Links"
+msgstr ""
+
+#: prefs/aboutPage.js:81
+msgid "GitHub repository"
+msgstr ""
+
+#: prefs/aboutPage.js:86
+msgid "Credits"
+msgstr ""
+
+#: prefs/aboutPage.js:94
+msgid "Features"
+msgstr ""
+
+#: prefs/aboutPage.js:100
+msgid "License"
+msgstr ""
+
+#: prefs/aboutPage.js:101
+msgid "MIT with mandatory attribution"
+msgstr ""
+
+#: prefs.js:19 ui/strings.js:21
 msgid "Applications"
 msgstr ""
 
-#: prefs.js:13
+#: prefs.js:19
 msgid "Installed apps, including Flatpak"
 msgstr ""
 
-#: prefs.js:14
+#: prefs.js:20
 msgid "Files and Folders"
 msgstr ""
 
-#: prefs.js:14
+#: prefs.js:20
 msgid "From the system file index (LocalSearch)"
 msgstr ""
 
-#: prefs.js:15 ui/strings.js:15
+#: prefs.js:21 prefs.js:45 ui/strings.js:19
 msgid "Calculator"
 msgstr ""
 
-#: prefs.js:15
+#: prefs.js:21
 msgid "Type math like 2+2*3 or 15% of 200"
 msgstr ""
 
-#: prefs.js:16
+#: prefs.js:22
 msgid "Unit and Currency Conversion"
 msgstr ""
 
-#: prefs.js:16
+#: prefs.js:22
 msgid "10 km in miles, 100 usd in brl"
 msgstr ""
 
-#: prefs.js:17
+#: prefs.js:23
 msgid "System Settings"
 msgstr ""
 
-#: prefs.js:17
+#: prefs.js:23
 msgid "Panels of the Settings app"
 msgstr ""
 
-#: prefs.js:18 ui/strings.js:19
+#: prefs.js:24 ui/strings.js:23
 msgid "Open Windows"
 msgstr ""
 
-#: prefs.js:18
+#: prefs.js:24
 msgid "Switch to a window that is already open"
 msgstr ""
 
-#: prefs.js:19 ui/strings.js:20
+#: prefs.js:25 ui/strings.js:24
 msgid "System Actions"
 msgstr ""
 
-#: prefs.js:19
+#: prefs.js:25
 msgid "Lock, suspend, restart, power off, log out"
 msgstr ""
 
-#: prefs.js:20 ui/strings.js:28
+#: prefs.js:26 ui/strings.js:32
 msgid "Contacts"
 msgstr ""
 
-#: prefs.js:20
+#: prefs.js:26
 msgid "From GNOME Contacts / Evolution Data Server"
 msgstr ""
 
-#: prefs.js:21
+#: prefs.js:27
 msgid "Calendar Events"
 msgstr ""
 
-#: prefs.js:21
+#: prefs.js:27
 msgid "From GNOME Calendar / Evolution Data Server"
 msgstr ""
 
-#: prefs.js:22 ui/strings.js:31
+#: prefs.js:28 prefs.js:47 ui/strings.js:35
 msgid "Emoji"
 msgstr ""
 
-#: prefs.js:22
+#: prefs.js:28
 msgid "Find emoji by name and copy them"
 msgstr ""
 
-#: prefs.js:23
+#: prefs.js:29
 msgid "Dictionary"
 msgstr ""
 
-#: prefs.js:23
+#: prefs.js:29
 msgid "English definitions from WordNet, if installed (dnf install wordnet)"
 msgstr ""
 
-#: prefs.js:24
+#: prefs.js:30
 msgid "Web Search"
 msgstr ""
 
-#: prefs.js:24
+#: prefs.js:30
 msgid "“Search the web” item and search prefixes"
 msgstr ""
 
-#: prefs.js:40
-msgid "General"
+#: prefs.js:37
+msgid "A universal search box for GNOME Shell."
 msgstr ""
 
-#: prefs.js:43
-msgid "Keyboard Shortcut"
+#: prefs.js:42
+msgid "Web Developer · Author and maintainer"
 msgstr ""
 
 #: prefs.js:44
+msgid "Apps, files and settings"
+msgstr ""
+
+#: prefs.js:46
+msgid "Unit and currency conversion"
+msgstr ""
+
+#: prefs.js:48
+msgid "Clipboard history"
+msgstr ""
+
+#: prefs.js:49 prefs.js:138
+msgid "Preview panel"
+msgstr ""
+
+#: prefs.js:50
+msgid "Results that learn from use"
+msgstr ""
+
+#: prefs.js:51
+msgid "Nothing you type leaves the computer"
+msgstr ""
+
+#: prefs.js:84
+msgid "General"
+msgstr ""
+
+#: prefs.js:87
+msgid "Keyboard Shortcut"
+msgstr ""
+
+#: prefs.js:88
 msgid ""
 "Ctrl+Space is also used by some input methods (IBus, Fcitx) to switch "
 "languages. If the search box does not open, or typing in other languages "
@@ -130,391 +195,387 @@ msgid ""
 "Ctrl+Alt+Space."
 msgstr ""
 
-#: prefs.js:49
+#: prefs.js:93
 msgid "Disabled"
 msgstr ""
 
-#: prefs.js:59
+#: prefs.js:103
 msgid "Open Miralight"
 msgstr ""
 
-#: prefs.js:66
+#: prefs.js:110
 msgid "Quick choices"
 msgstr ""
 
-#: prefs.js:78
+#: prefs.js:122
 msgid "Appearance"
 msgstr ""
 
-#: prefs.js:80
+#: prefs.js:124
 msgid "Theme"
 msgstr ""
 
-#: prefs.js:81
+#: prefs.js:125
 msgid "Follow system"
 msgstr ""
 
-#: prefs.js:81
+#: prefs.js:125
 msgid "Light"
 msgstr ""
 
-#: prefs.js:81
+#: prefs.js:125
 msgid "Dark"
 msgstr ""
 
-#: prefs.js:88
+#: prefs.js:132
 msgid "Background opacity"
 msgstr ""
 
-#: prefs.js:89
+#: prefs.js:133
 msgid "Blur the background"
 msgstr ""
 
-#: prefs.js:90
+#: prefs.js:134
 msgid "Blurs what is behind the search box"
 msgstr ""
 
-#: prefs.js:91
+#: prefs.js:135
 msgid "Blur strength"
 msgstr ""
 
-#: prefs.js:94
-msgid "Preview panel"
-msgstr ""
-
-#: prefs.js:95
+#: prefs.js:139
 msgid "Show a preview of the selected item on the right"
 msgstr ""
 
-#: prefs.js:96
+#: prefs.js:140
 msgid "Remember last search"
 msgstr ""
 
-#: prefs.js:97
+#: prefs.js:141
 msgid "Reopen with the previous search selected, ready to be replaced"
 msgstr ""
 
-#: prefs.js:104
+#: prefs.js:148
 msgid "Set Shortcut"
 msgstr ""
 
-#: prefs.js:105
+#: prefs.js:149
 msgid "Press the new key combination, Esc to cancel or Backspace to disable."
 msgstr ""
 
-#: prefs.js:107
+#: prefs.js:151
 msgid "Cancel"
 msgstr ""
 
-#: prefs.js:134
+#: prefs.js:178
 msgid "Search"
 msgstr ""
 
-#: prefs.js:137
+#: prefs.js:181
 msgid "Categories"
 msgstr ""
 
-#: prefs.js:138
+#: prefs.js:182
 msgid "Choose which kinds of results appear."
 msgstr ""
 
-#: prefs.js:161
+#: prefs.js:205
 msgid "Results"
 msgstr ""
 
-#: prefs.js:163
+#: prefs.js:207
 msgid "Results per category"
 msgstr ""
 
-#: prefs.js:171
+#: prefs.js:215
 msgid "Files"
 msgstr ""
 
-#: prefs.js:172
+#: prefs.js:216
 msgid ""
 "Files come from the system index. Folders indexed by the system are set in "
 "Settings → Search."
 msgstr ""
 
-#: prefs.js:174
+#: prefs.js:218
 msgid "Search inside documents"
 msgstr ""
 
-#: prefs.js:175
+#: prefs.js:219
 msgid "Match words in the contents of indexed documents"
 msgstr ""
 
-#: prefs.js:176
+#: prefs.js:220
 msgid "Only search in"
 msgstr ""
 
-#: prefs.js:177
+#: prefs.js:221
 msgid "Empty means every indexed folder"
 msgstr ""
 
-#: prefs.js:178
+#: prefs.js:222
 msgid "Never show files from"
 msgstr ""
 
-#: prefs.js:182
+#: prefs.js:226
 msgid "Search Filters"
 msgstr ""
 
-#: prefs.js:183
+#: prefs.js:227
 msgid ""
 "kind:folder  kind:image  kind:pdf  kind:document  kind:music  kind:video  "
 "in:~/Documents\n"
 "Portuguese words also work: kind:pasta, kind:imagem, em:~/Documentos"
 msgstr ""
 
-#: prefs.js:202 prefs.js:277
+#: prefs.js:246 prefs.js:321
 msgid "Remove"
 msgstr ""
 
-#: prefs.js:216
+#: prefs.js:260
 msgid "Add folder"
 msgstr ""
 
-#: prefs.js:246 ui/strings.js:33
+#: prefs.js:290 ui/strings.js:37
 msgid "Web"
 msgstr ""
 
-#: prefs.js:248
+#: prefs.js:292
 msgid "Search Engines"
 msgstr ""
 
-#: prefs.js:249
+#: prefs.js:293
 #, javascript-format
 msgid ""
 "Type a prefix and a space to search directly, e.g. “g gnome shell”. Use %s "
 "where the search text goes. Nothing is sent until you choose a web result."
 msgstr ""
 
-#: prefs.js:255
+#: prefs.js:299
 msgid "Default engine"
 msgstr ""
 
-#: prefs.js:272
+#: prefs.js:316
 msgid "Prefix"
 msgstr ""
 
-#: prefs.js:273
+#: prefs.js:317
 msgid "Name"
 msgstr ""
 
-#: prefs.js:274
+#: prefs.js:318
 msgid "URL"
 msgstr ""
 
-#: prefs.js:301
+#: prefs.js:345
 msgid "Add Engine"
 msgstr ""
 
-#: prefs.js:305
+#: prefs.js:349
 msgid "New engine"
 msgstr ""
 
-#: prefs.js:320
+#: prefs.js:364
 msgid "Privacy"
 msgstr ""
 
-#: prefs.js:322
+#: prefs.js:366
 msgid "Network"
 msgstr ""
 
-#: prefs.js:323
+#: prefs.js:367
 msgid ""
 "What you type never leaves this computer, except when you open a web search "
 "result or when currency rates are downloaded (only the list of rates is "
 "requested, never your text)."
 msgstr ""
 
-#: prefs.js:326
+#: prefs.js:370
 msgid "Download currency rates"
 msgstr ""
 
-#: prefs.js:327
+#: prefs.js:371
 msgid "Updated in the background at most a few times per day"
 msgstr ""
 
-#: prefs.js:331
+#: prefs.js:375
 msgid "Clipboard History"
 msgstr ""
 
-#: prefs.js:332
+#: prefs.js:376
 msgid ""
 "When on, text you copy is kept in memory (never written to disk) so you can "
 "search it with the “clip ” prefix. Passwords copied from password managers "
 "may end up in the history."
 msgstr ""
 
-#: prefs.js:335
+#: prefs.js:379
 msgid "Remember clipboard history"
 msgstr ""
 
-#: prefs.js:337
+#: prefs.js:381
 msgid "Entries to keep"
 msgstr ""
 
-#: prefs.js:346
+#: prefs.js:390
 msgid "Learning"
 msgstr ""
 
-#: prefs.js:347
+#: prefs.js:391
 msgid ""
 "Miralight remembers which results you open to rank them higher. This data "
 "stays in ~/.local/share/miralight/usage.json."
 msgstr ""
 
-#: prefs.js:350
+#: prefs.js:394
 msgid "Forget Usage History"
 msgstr ""
 
-#: providers/clipboard.js:125
+#: providers/clipboard.js:129
 msgid "just now"
 msgstr ""
 
-#: providers/clipboard.js:126
+#: providers/clipboard.js:130
 #, javascript-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: providers/clipboard.js:127
+#: providers/clipboard.js:131
 #, javascript-format
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: providers/clipboard.js:132
+#: providers/clipboard.js:136
 #, javascript-format
 msgid "%d character"
 msgid_plural "%d characters"
 msgstr[0] ""
 msgstr[1] ""
 
-#: providers/clipboard.js:153 ui/strings.js:32
+#: providers/clipboard.js:157 ui/strings.js:36
 msgid "Clipboard"
 msgstr ""
 
-#: providers/converter.js:115
+#: providers/converter.js:119
 msgid "Updating exchange rates…"
 msgstr ""
 
-#: providers/converter.js:116
+#: providers/converter.js:120
 msgid "Exchange rates are turned off in the preferences"
 msgstr ""
 
-#: providers/converter.js:144
+#: providers/converter.js:148
 #, javascript-format
 msgid "ECB rates of %s"
 msgstr ""
 
-#: providers/dictionary.js:196
+#: providers/dictionary.js:200
 msgid "WordNet (English)"
 msgstr ""
 
-#: providers/web.js:73
+#: providers/web.js:77
 #, javascript-format
 msgid "Open %s"
 msgstr ""
 
-#: providers/web.js:92
+#: providers/web.js:96
 #, javascript-format
 msgid "Search %s for “%s”"
 msgstr ""
 
-#: providers/windows.js:41
+#: providers/windows.js:45
 #, javascript-format
 msgid "Workspace %d"
 msgstr ""
 
-#: ui/panel.js:93
+#: ui/panel.js:97
 msgid "Miralight Search"
 msgstr ""
 
-#: ui/panel.js:123
+#: ui/panel.js:127
 msgid "No Results"
 msgstr ""
 
-#: ui/panel.js:437
+#: ui/panel.js:443
 msgid "File copied"
 msgstr ""
 
-#: ui/panel.js:457 ui/panel.js:467
+#: ui/panel.js:463 ui/panel.js:473
 msgid "Copied"
 msgstr ""
 
-#: ui/preview.js:204 ui/preview.js:215 ui/preview.js:234
+#: ui/preview.js:211 ui/preview.js:222 ui/preview.js:241
 msgid "Where"
 msgstr ""
 
-#: ui/preview.js:215
+#: ui/preview.js:222
 msgid "Status"
 msgstr ""
 
-#: ui/preview.js:215
+#: ui/preview.js:222
 msgid "File not found"
 msgstr ""
 
-#: ui/preview.js:228
+#: ui/preview.js:235
 msgid "Kind"
 msgstr ""
 
-#: ui/preview.js:230
+#: ui/preview.js:237
 msgid "Size"
 msgstr ""
 
-#: ui/preview.js:233
+#: ui/preview.js:240
 msgid "Modified"
 msgstr ""
 
-#: ui/strings.js:14
+#: ui/strings.js:18
 msgid "Top Hit"
 msgstr ""
 
-#: ui/strings.js:16
+#: ui/strings.js:20
 msgid "Conversion"
 msgstr ""
 
-#: ui/strings.js:18
+#: ui/strings.js:22
 msgid "Settings"
 msgstr ""
 
-#: ui/strings.js:21
+#: ui/strings.js:25
 msgid "Documents"
 msgstr ""
 
-#: ui/strings.js:22
+#: ui/strings.js:26
 msgid "Folders"
 msgstr ""
 
-#: ui/strings.js:23
+#: ui/strings.js:27
 msgid "Images"
 msgstr ""
 
-#: ui/strings.js:24
+#: ui/strings.js:28
 msgid "PDF Documents"
 msgstr ""
 
-#: ui/strings.js:25
+#: ui/strings.js:29
 msgid "Music"
 msgstr ""
 
-#: ui/strings.js:26
+#: ui/strings.js:30
 msgid "Movies"
 msgstr ""
 
-#: ui/strings.js:27
+#: ui/strings.js:31
 msgid "Other Files"
 msgstr ""
 
-#: ui/strings.js:29
+#: ui/strings.js:33
 msgid "Events"
 msgstr ""
 
-#: ui/strings.js:30
+#: ui/strings.js:34
 msgid "Definition"
 msgstr ""
